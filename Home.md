@@ -1,0 +1,1 @@
+https://github.com/zeynepdinc1234/TestOtomasyonDeneme1/wiki adresi üzerinde hem diğer projelerime hemde daha detaylı dökümantasyona ulaşabilirsiniz.
